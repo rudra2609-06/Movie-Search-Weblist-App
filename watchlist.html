@@ -1,0 +1,24 @@
+  <!DOCTYPE html>
+  <html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Watchlist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-[#1a1a2e] min-h-screen">
+    <div class="container mx-auto px-4 py-8">
+      <div class="flex justify-between items-center mb-8">
+        <h1 class="text-[#00d9ff]  text-4xl font-bold">🎬 My Watchlist</h1>
+        <a href="index.html" class="bg-[#00d9ff] text-[#1a1a2e] px-6 py-2 rounded-lg font-semibold hover:bg-[#00b8d4]">
+          ← Back to Search
+        </a>
+      </div>
+      <div id="watchlist-grid" class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6"></div>
+    </div>
+    <script src="watchlist.js"></script>
+  </body>
+
+  </html>

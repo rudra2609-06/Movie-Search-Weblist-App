@@ -1,0 +1,153 @@
+<!doctype html>
+<html>
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Movie Search Weblist App</title>
+	<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#1a1a2e] min-h-screen">
+	<!-- Header -->
+	<header class="bg-[#0f0f1e] shadow-lg">
+		<div class="container mx-auto max-w-[1240px] px-4 py-4">
+			<div class="flex items-center justify-between gap-6">
+				<!-- Logo -->
+				<div class="heading">
+					<h1 class="text-[#ffffff] text-3xl font-bold flex items-center gap-2">
+						🎬 MovieFlix
+					</h1>
+				</div>
+				
+				<!-- Search and Watchlist -->
+				<div class="search flex items-stretch gap-3 flex-1 max-w-2xl">
+					<input type="text" id="search-movie"
+						class="flex-1 px-4 py-3 bg-[#0f3460] text-[#e4e4e4] border border-[#0f3460] focus:outline-none focus:border-[#00d9ff] rounded-lg placeholder:text-[#6c757d] transition duration-300"
+						placeholder="Search for movies...">
+					<button id="watchlist"
+						class="bg-[#e94560] px-6 py-3 rounded-lg text-white font-semibold cursor-pointer hover:bg-[#c23b52] transition duration-300 shadow-md whitespace-nowrap">
+						My Watchlist
+					</button>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	<!-- Main Content -->
+	<main>
+		<section id="displayResultSection" class="display-result py-12">
+			<div class="container mx-auto max-w-[1240px] px-4">
+				<!-- Section Title -->
+				<h2 id="result-text" class="hidden text-center text-[#ffffff] text-3xl font-bold mb-8">Search Results</h2>
+				
+				<!-- Movie Grid -->
+				<div  class="display-movie-details mt-8">
+					<div id="movie-grid" class="hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+						
+						<!-- Movie Card 1 -->
+						<div class="movie-card bg-[#16213e] rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-105">
+							<!-- Movie Poster -->
+							<div class="poster-container bg-[#0f3460] h-80 flex items-center justify-center overflow-hidden">
+								<img src="https://via.placeholder.com/300x450/0f3460/e4e4e4?text=Movie+Poster" 
+									id="movie-img"
+									alt="movie-poster" 
+									class="w-full h-full object-cover">
+							</div>
+							
+							<!-- Movie Info -->
+							<div class="p-4">
+								<h3 id="movie-heading" class="text-[#ffffff] text-lg font-semibold mb-2 truncate">Movie Title Here</h3>
+								
+								<!-- Rating and Year -->
+								<div class="flex items-center justify-between mb-4 text-[#94a1b2]">
+									<div class="flex items-center gap-1">
+										<span class="text-[#ffd700]">⭐</span>
+										<span id="movie-rating" class="font-medium">8.5</span>
+									</div>
+									<span id="movie-year" class="text-sm">2023</span>
+								</div>
+								
+								<!-- Action Button -->
+								<button class="w-full bg-[#00d9ff] text-[#1a1a2e] py-2 rounded-lg font-semibold hover:bg-[#00b8d4] transition duration-300">
+									+ Add to Watchlist
+								</button>
+							</div>
+						</div>
+
+						<!-- Movie Card 2 -->
+						<div class="movie-card bg-[#16213e] rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-105">
+							<div class="poster-container bg-[#0f3460] h-80 flex items-center justify-center overflow-hidden">
+								<img src="https://via.placeholder.com/300x450/0f3460/e4e4e4?text=Movie+Poster" 
+									alt="movie-poster" 
+									class="w-full h-full object-cover">
+							</div>
+							<div class="p-4">
+								<h3 class="text-[#ffffff] text-lg font-semibold mb-2 truncate">Another Movie</h3>
+								<div class="flex items-center justify-between mb-4 text-[#94a1b2]">
+									<div class="flex items-center gap-1">
+										<span class="text-[#ffd700]">⭐</span>
+										<span class="font-medium">7.2</span>
+									</div>
+									<span class="text-sm">2022</span>
+								</div>
+								<button class="w-full bg-[#00d9ff] text-[#1a1a2e] py-2 rounded-lg font-semibold hover:bg-[#00b8d4] transition duration-300">
+									+ Add to Watchlist
+								</button>
+							</div>
+						</div>
+
+						<!-- Movie Card 3 -->
+						<div class="movie-card bg-[#16213e] rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-105">
+							<div class="poster-container bg-[#0f3460] h-80 flex items-center justify-center overflow-hidden">
+								<img src="https://via.placeholder.com/300x450/0f3460/e4e4e4?text=Movie+Poster" 
+									id="movie-poster"
+									alt="movie-poster" 
+									class="w-full h-full object-cover">
+							</div>
+							<div class="p-4">
+								<h3 class="text-[#ffffff] text-lg font-semibold mb-2 truncate">Third Movie</h3>
+								<div class="flex items-center justify-between mb-4 text-[#94a1b2]">
+									<div class="flex items-center gap-1">
+										<span  class="text-[#ffd700]">⭐</span>
+										<span  class="font-medium">9.0</span>
+									</div>
+									<span  class="text-sm">2021</span>
+								</div>
+								<button class="w-full bg-[#00d9ff] text-[#1a1a2e] py-2 rounded-lg font-semibold hover:bg-[#00b8d4] transition duration-300">
+									+ Add to Watchlist
+								</button>
+							</div>
+						</div>
+
+						<!-- Movie Card 4 -->
+						<div class="movie-card bg-[#16213e] rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-105">
+							<div class="poster-container bg-[#0f3460] h-80 flex items-center justify-center overflow-hidden">
+								<img src="https://via.placeholder.com/300x450/0f3460/e4e4e4?text=Movie+Poster" 
+									alt="movie-poster" 
+									class="w-full h-full object-cover">
+							</div>
+							<div class="p-4">
+								<h3 class="text-[#ffffff] text-lg font-semibold mb-2 truncate">Fourth Movie</h3>
+								<div class="flex items-center justify-between mb-4 text-[#94a1b2]">
+									<div class="flex items-center gap-1">
+										<span class="text-[#ffd700]">⭐</span>
+										<span class="font-medium">6.8</span>
+									</div>
+									<span class="text-sm">2024</span>
+								</div>
+								<button class="w-full bg-[#00d9ff] text-[#1a1a2e] py-2 rounded-lg font-semibold hover:bg-[#00b8d4] transition duration-300">
+									+ Add to Watchlist
+								</button>
+							</div>
+						</div>
+
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+	<script src="./script.js"></script>
+</body>
+
+</html>
